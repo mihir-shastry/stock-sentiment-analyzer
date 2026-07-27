@@ -1,2 +1,10 @@
 .env
 .DS_Store
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+venv/
+.venv/
+data/
+*.pkl
+*.index
